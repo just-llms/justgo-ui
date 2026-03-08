@@ -1,0 +1,37 @@
+/* JustGo – design reference: CRED (cred.club): clarity, bold typography, premium dark theme */
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --color-surface: #0a0a0a;
+  --color-surface-elevated: #141414;
+  --color-border: rgba(255, 255, 255, 0.06);
+  --color-text-primary: #fafafa;
+  --color-text-muted: #a1a1aa;
+  --color-accent: #38bdf8;
+  --color-accent-hover: #7dd3fc;
+}
+
+@utility font-heading {
+  font-family: var(--font-display);
+}
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+    min-height: 100vh;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+}
